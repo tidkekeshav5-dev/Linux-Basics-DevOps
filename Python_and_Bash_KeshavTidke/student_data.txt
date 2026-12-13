@@ -1,0 +1,4 @@
+Python and Bash DevOps Assignment
+Name: Keshav Tidke
+Task 3: Writing Data into a File
+Python is easy to learn and use.
